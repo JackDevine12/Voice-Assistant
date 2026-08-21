@@ -23,3 +23,17 @@ def speak(text):
     except Exception as e:
         #Print the error message to console
         print(f"Error in text-to-speech: {e}")
+
+#Function to wish a either good morning, good afternoon, or good evening to the user based on the current time of day
+def wish():
+    #Get timestamp of current time and extract the hour from it
+    hour = int(datetime.datetime.now().hour)
+    #Check the hour and wish the user accordingly
+    if hour < 12:
+        speak("Good Morning!")
+    elif hour < 18:
+        speak("Good Afternoon!")
+    else:
+        speak("Good Evening!")
+    #Greet the user afterwards and ask how you can help them
+    speak("I am your voice assistant, How can I help you today?")
