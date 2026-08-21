@@ -37,3 +37,8 @@ def wish():
         speak("Good Evening!")
     #Greet the user afterwards and ask how you can help them
     speak("I am your voice assistant, How can I help you today?")
+
+#Function to take command from the user to do what they want the assistant to do
+def takeCommand():
+    #Use the input function to take command from the user 
+    return input("You(Type your command): ").lower()
